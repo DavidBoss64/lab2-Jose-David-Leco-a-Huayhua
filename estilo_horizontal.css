@@ -1,0 +1,25 @@
+/*JOSE DAVID LECOÑA HUAYHUA*/
+#menuhorizontal {               /* Da estilo general al menú llamado 'menuhorizontal' */
+    margin: 0;                  /* Quita los espacios externos del menú */
+    padding: 0;                 /* Quita los espacios internos del menú */
+    list-style-type: none;      /* Elimina los puntos o viñetas de la lista */
+}
+
+#menuhorizontal a {             /* Aplica estilo a los enlaces dentro del menú */
+    width: 100px;               /* Define un ancho fijo de 100 píxeles para cada enlace */
+    text-decoration: none;      /* Quita el subrayado del texto del enlace */
+    text-align: center;         /* Centra el texto dentro del enlace */
+    color: #ff0000;             /* Pone el texto de color rojo */
+    background-color: #f7f8e8;  /* Da un color de fondo claro al enlace */
+    padding: 3px 5px;           /* Agrega espacio interno arriba, abajo y a los lados */
+    border-right: 1px solid blue; /* Agrega una línea azul a la derecha del enlace */
+    display: block;             /* Hace que el enlace ocupe todo el espacio disponible como un bloque */
+}
+
+#menuhorizontal li {            /* Da estilo a los elementos de la lista del menú */
+    float: left;                /* Coloca los elementos uno al lado del otro (horizontalmente) */
+}
+
+#menuhorizontal a:hover {       /* Cambia el estilo cuando el mouse pasa por encima del enlace */
+    background-color: #336699;  /* Cambia el fondo a un color azul oscuro */
+}

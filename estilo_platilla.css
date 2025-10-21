@@ -1,0 +1,81 @@
+/*JOSE DAVID LECOÑA HUAYHUA*/
+body {
+    font-family: 'Segoe UI', Arial, sans-serif; 
+    margin: 0;                                 /* Quita espacios del borde */
+    background-color: #f3f6fa;                 /* Fondo gris muy claro */
+    color: #333;                               /* Color del texto principal */
+}
+
+/* Banner o encabezado */
+#banner {
+    background: linear-gradient(135deg, #4a90e2, #0072ff); /* Fondo con degradado azul */
+    color: white;                              /* Texto blanco */
+    text-align: center;                        /* Centra el contenido */
+    padding: 40px 20px;                        /* Espacio interno */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); /* Sombra debajo del banner */
+    border-bottom-left-radius: 15px;           /* Bordes redondeados */
+    border-bottom-right-radius: 15px;
+}
+
+#banner h1 {
+    margin: 0;                                 /* Quita espacios arriba y abajo */
+    font-size: 36px;                           /* Tamaño grande para el título */
+}
+
+#banner p {
+    font-size: 18px;                           /* Tamaño medio para el subtítulo */
+    margin-top: 8px;
+}
+
+/* Menú de navegación */
+#menu {
+    text-align: center;                        /* Centra los botones del menú */
+    background-color: #ffffff;                 /* Fondo blanco */
+    padding: 10px 0;                           /* Espacio interno */
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);  /* Sombra ligera */
+    border-radius: 10px;                       /* Bordes redondeados */
+    margin: 10px auto;                         /* Centra el menú horizontalmente */
+    width: 80%;                                /* Menú un poco más corto que la página */
+}
+
+/* Estilo de los enlaces del menú */
+#menu a {
+    color: #336699;                            /* Color azul del texto */
+    text-decoration: none;                     /* Quita el subrayado */
+    padding: 10px 20px;                        /* Espacio interno de los botones */
+    margin: 0 10px;                            /* Espacio entre botones */
+    border-radius: 20px;                       /* Bordes redondeados */
+    transition: 0.3s;                          /* Suaviza los cambios de color */
+    font-weight: bold;                         /* Letras un poco más gruesas */
+}
+
+/* Efecto cuando se pasa el mouse por encima */
+#menu a:hover {
+    background-color: #336699;                 /* Cambia el fondo a azul */
+    color: white;                              /* Texto se vuelve blanco */
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);  /* Sombra para resaltar */
+}
+
+/* Área del contenido principal */
+#contenido {
+    background-color: #e1ecf7;                 /* Fondo azul muy suave */
+    text-align: center;                        /* Centra el texto */
+    padding: 60px 20px;                        /* Espacio interno amplio */
+    margin: 20px auto;                         /* Centra el bloque en la página */
+    width: 80%;                                /* Ancho moderado */
+    border-radius: 15px;                       /* Bordes suaves */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* Sombra para darle profundidad */
+    font-size: 20px;                           /* Tamaño del texto */
+}
+
+/* Pie de página */
+footer {
+    background-color: #336699;                 /* Fondo azul oscuro */
+    color: white;                              /* Texto blanco */
+    text-align: center;                        /* Centra el texto */
+    padding: 15px;                             /* Espacio interno */
+    margin-top: 30px;                          /* Espacio encima del pie */
+    border-top-left-radius: 15px;              /* Bordes redondeados arriba */
+    border-top-right-radius: 15px;
+    font-size: 14px;                           /* Tamaño más pequeño para el pie */
+}

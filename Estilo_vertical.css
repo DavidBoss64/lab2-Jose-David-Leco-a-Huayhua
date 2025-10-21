@@ -1,0 +1,28 @@
+/*JOSE DAVID LECOÑA HUAYHUA*/
+#menu {                                  /* Da estilo general al menú llamado 'menu' */
+    font-family: Arial, Helvetica, sans-serif;  /* Usa letras del tipo Arial o similares */
+}
+
+#menu p {                                /* Aplica estilo a los párrafos dentro del menú */
+    margin: 0px;                         /* Quita los espacios externos del párrafo */
+    padding: 0px;                        /* Quita los espacios internos del párrafo */
+}
+
+#menu a {                                /* Da estilo a los enlaces (links) del menú */
+    display: block;                      /* Hace que cada enlace ocupe toda una línea como un bloque */
+    padding: 3px;                        /* Agrega espacio interno para que el texto no quede pegado al borde */
+    width: 160px;                        /* Define un ancho fijo de 160 píxeles para cada enlace */
+    background-color: #f7f8e8;           /* Pone un color de fondo claro */
+    border-bottom: 1px solid #eeeeee;    /* Agrega una línea gris debajo de cada enlace para separarlos */
+    text-align: center;                  /* Centra el texto dentro del enlace */
+}
+
+#menu a:link, #menu a:visited {          /* Da estilo a los enlaces normales y ya visitados */
+    color: #ff0000;                      /* Pone el texto de color rojo */
+    text-decoration: none;               /* Quita el subrayado del texto */
+}
+
+#menu a:hover {                          /* Cambia el estilo cuando el mouse pasa por encima del enlace */
+    background-color: #336699;           /* Cambia el fondo a color azul oscuro */
+    color: #ffffff;                      /* Cambia el color del texto a blanco */
+}
